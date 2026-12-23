@@ -1,30 +1,25 @@
 # Olá! Sou Matheus Fernandes Jaconis
 
-**Desenvolvedor Full Stack com experiência em sistemas corporativos e especialização em Backend Java e Spring Boot.**
+**Desenvolvedor Backend / Full Stack Java com experiência em APIs REST, sistemas corporativos e integrações.**
 
-Atuo em uma consultoria ERP SAP, desenvolvendo APIs e integrações entre sistemas, trabalhando com regras de negócio, SQL e investigação de incidentes em produção.
+Atuo com soluções integradas ao SAP Business One (APIs, regras de negócio, SQL/SAP HANA e resolução de incidentes em produção). Antes disso, atuei como Desenvolvedor Full Stack com Node.js, TypeScript, Fastify, React, Next.js, PostgreSQL e arquitetura multi-tenant.
 
-Minha experiência com Node.js, TypeScript e bancos de dados complementa meu aprofundamento em Java. Busco oportunidades como **Desenvolvedor Backend Java**, com interesse especial em bancos, fintechs e soluções financeiras.
+Meu foco técnico está em **Backend Java** e **Full Stack Java**, construindo APIs e aplicações confiáveis, testáveis e bem estruturadas.
 
-## Experiência profissional
+## Experiência e atuação
 
-- Desenvolvimento de soluções integradas ao **SAP Business One**.
-- Construção e manutenção de **APIs REST e integrações corporativas**.
-- Consultas, processamento e análise de dados com **SQL e SAP HANA**.
-- Investigação e resolução de problemas em produção.
-
-## Foco técnico
-
-**Java · Spring Boot · APIs REST · PostgreSQL · JPA/Hibernate · Testes automatizados**
-
-Nos projetos pessoais, aprofundo conceitos de transações, autenticação, mensageria com RabbitMQ e consistência de dados.
+- **Backend & APIs:** Java 21, Spring Boot, Spring Security, JPA/Hibernate, Node.js, TypeScript e Fastify.
+- **Front-end:** React, Next.js, TypeScript, JavaScript e Vue.js.
+- **Dados & Mensageria:** PostgreSQL, MySQL, Prisma, Flyway, Redis, RabbitMQ e SAP HANA SQL.
+- **Integrações & Qualidade:** SAP Business One, APIs REST, webhooks, filas/workers, idempotência, JUnit, Mockito, Docker e GitHub Actions.
 
 ## Projetos em destaque
 
-- **[BankFlow](https://github.com/mfjaconis/bank-flow)** — aplicação bancária de portfólio com Java, Spring Boot, PostgreSQL e RabbitMQ, envolvendo contas, transferências, autenticação e processamento assíncrono.
-- **[E-commerce API](https://github.com/mfjaconis/ecommerce-api-springboot)** — API com Spring Boot, JPA e MySQL para clientes, produtos e pedidos, com cálculo de valores e controle de estoque.
-- **[Projetos Backend Node.js](https://github.com/mfjaconis/backend-learning-journey)** — trajetória complementar com APIs em Node.js e TypeScript, persistência, autenticação e testes.
+- **[BankFlow](https://github.com/mfjaconis/bank-flow)** — arquitetura de microsserviços com Java 21, Spring Boot, Spring Cloud Gateway, PostgreSQL, RabbitMQ, Redis e testes automatizados (idempotência, rate limiting e auditoria).
+- **Spartaco** *(código privado — cliente real)* — sistema full stack de portaria e gestão com Java 21, Spring Boot, Spring Security, JWT, Flyway, PostgreSQL e React/TypeScript (RBAC por vínculo, auditoria e exclusão lógica).
+- **[E-commerce API](https://github.com/mfjaconis/ecommerce-api-springboot)** — API REST com Spring Boot, JPA e MySQL para clientes, produtos e pedidos, com cálculo de valores e controle de estoque.
+- **[Backend Node.js & TypeScript](https://github.com/mfjaconis/backend-learning-journey)** — projetos complementares com APIs em Node.js/TypeScript, persistência, autenticação e testes.
 
 ## Contato
 
-[LinkedIn](https://www.linkedin.com/in/matheus-jaconis) · [matheusjaconis@gmail.com](mailto:matheusjaconis@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/matheus-jaconis/)
